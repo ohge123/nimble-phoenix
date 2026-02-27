@@ -1,4 +1,4 @@
 # nimble-phoenix
 
-Development progress: step 2 of 10.
+Development progress: step 3 of 10.
 Language: javascript.
